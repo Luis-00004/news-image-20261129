@@ -7,18 +7,24 @@
 One-image front page summing up world news for **Sunday 29 November 2026**,
 built for the make.fun bounty `news-image-20261129` ($100).
 
-- **Top stories:** Spain votes in a snap general election (PP leads, needs
-  Vox for a majority); OPEC+ keeps oil output unchanged into 2027;
-  the Houthis threaten Saudi Red Sea ports after the Ras Isa attack.
+- **Top stories:** PP wins Spain (132 seats, Vox 52, 184 together past
+  the 176 majority) as Sánchez concedes; OPEC+ holds oil output but
+  puts off the 2027 decision to June 2027; the Houthis threaten Saudi
+  Red Sea ports after the Ras Isa attack.
 - **Format:** 1024×1024 PNG, 45 stories (3 lead, 12 medium, 30 list),
   a "WHERE IT HAPPENED" map with pins 1–15, a UTC timeline, a "THE DAY
   IN NUMBERS" panel and a "DATE CHECK" box of older stories deliberately
   left out. Every story happened, or was first reported, on 29 Nov 2026.
-- **Theme:** odd date → deep warm garnet red, varied from the 27 Nov crimson.
+- **Theme:** odd date → bright deep crimson red (165,22,28), varied from
+  the v1 garnet (138,26,34). This is v2, built 1 Dec 2026 with the
+  evening results (Spain count, OPEC+ formal outcome, Trump Starlink
+  remark, Alaska M7.4 quake, Qatar GP, Merseyside derby); it replaces
+  v1 "Garnet Sunday" (10-prompt score 89.75).
 
 ## Files
 
-- `entry.png` — the front page (1024×1024, 753,753 bytes, deterministic).
+- `entry.png` — the front page (1024×1024, 801,788 bytes, deterministic,
+  sha256 dd70c984f50baf43f4fa47f0f2054b0c0614a47ed3cecfa2cc1a130b7cdecd09).
 - `main.ts` — entry program: copies `entry.png` to `/output/entry.png`
   (Node 22, standard library only; `MAKEFUN_OUTPUT_DIR` overrides `/output`).
 - `build_news_image_20261129.py` — the renderer (Python 3 + Pillow, no
