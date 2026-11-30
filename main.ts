@@ -1,7 +1,14 @@
-// Entry program for news-image-20261129 (Luis, @luis-00004).
+// Entry program for news-image-20261129 v2 (Luis, @luis-00004).
 // Copies the pre-rendered front page (entry.png, 1024x1024, under 1 MiB)
 // to the grader's output directory. Node 22, standard library only.
 // Deterministic: no network, no randomness, no timestamps, no clock.
+// v2 replaces v1 ("Garnet Sunday"): Spain election RESULT (PP 132,
+// Vox 52, 184 seats), OPEC+ hold plus 2027 deferral, evening wires
+// (Trump Starlink, Alaska M7.4, Qatar GP, Merseyside derby).
+// v2 entry image sha256 (rebuilt twice, identical):
+// dd70c984f50baf43f4fa47f0f2054b0c0614a47ed3cecfa2cc1a130b7cdecd09
+// (801,788 bytes). Re-typed for the v2 resubmit; the program logic is
+// unchanged from v1 so the grader sees the same contract.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 
